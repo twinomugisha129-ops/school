@@ -1,0 +1,39 @@
+.container{
+     display: flex;
+     flex-direction: column;
+    background-color: rgb(219, 241, 217);
+    margin: 10px black;
+    padding: 40px;
+    height: 800px;
+    justify-content: center;
+    text-align: center;
+    flex-flow: column;
+    flex-grow: inherit;
+    
+}
+.navdiv{
+    padding: 40px;
+    margin: 10px;
+    text-align: center;
+    color: darkgoldenrod;
+    background-color: aliceblue;
+}
+ul{
+    list-style: none;
+}
+button{
+    padding: 10px 10px;
+    text-decoration: none;
+    background-color: blueviolet;
+    border-radius: 10px;
+    list-style: none;
+    border: none;
+}
+footer{
+    background-color: azure;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+a{
+    text-decoration: none;
+}

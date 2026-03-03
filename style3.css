@@ -1,0 +1,97 @@
+*{
+    box-sizing: content-box;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(t0 top red yellow);
+    flex-grow: inherit;
+    flex-shrink: inherit;
+    flex-wrap: wrap;
+    
+}
+.li,a,button {color: rgb(29, 11, 236);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    margin: 0px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    flex-wrap: wrap;
+}
+.logo{
+    cursor: pointer;
+}
+.nav-links{
+    list-style: none;
+}
+.nav-links li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+.nav-links li a {
+    transition: all 0.3s ease 0s;
+
+}
+.nav-links li a:hover {
+    color: rgb(147, 46, 142);
+
+}
+button{
+    padding: 9px 25px;
+    background-color: whitesmoke;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    flex-wrap: wrap;
+
+}
+button:hover {
+    color: rgb(226, 17, 17);
+
+}
+main{
+    display: flex;
+    flex-direction: row;
+    box-sizing: content-box;
+    padding: 5px 5px;
+    align-items: center;
+    height: inherit;
+    height: 700px;
+    width: 80%;
+    padding-left: 90px;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    background-image: url(fit1.jpg);
+    flex-wrap: wrap;
+    width: 80%;
+    height: 600px;
+    padding:15px 60px;
+    margin: 20px;
+    font-weight: bold;
+    padding-right: 40px;
+    flex-shrink: inherit;
+    flex-grow: inherit;
+    -ms-flex-wrap: wrap;
+}
+h1{
+    color: rgb(100, 105, 0);
+    font-size: larger;
+    font-weight: bolder;
+    text-align: center;
+    padding: 15px;
+    text-emphasis: inherit;
+    font-size: 4em;
+
+}
+footer{
+    padding-left: 30px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    
+}

@@ -1,0 +1,37 @@
+.container{
+     display: flex;
+     flex-direction: column;
+    background-color: #eff5ee;
+    margin: 10px black;
+    padding: 40px;
+    height: 1500px;
+    justify-content: center;
+    text-align: center;
+    justify-content:space-around;
+    text-shadow: 10px;
+    flex-grow: inherit;
+    flex-shrink: inherit;
+    flex-wrap: wrap;
+
+
+}
+.header{
+    text-align: center;
+    color: rgb(40, 132, 132);
+}
+.footer{
+    background-color:rgb(208, 223, 206);
+
+}
+.footer-button{
+    text-decoration: none;
+    padding: 5px 5px;
+    border: none;
+}
+footer:hover{
+    transition: 3s;
+    transform: rotate(360 edge);
+}
+a{
+    text-decoration: none;
+}
